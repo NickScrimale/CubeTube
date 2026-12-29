@@ -40,3 +40,4 @@ class VideoUploadForm(forms.Form):
                 raise forms.ValidationError("This video type is not allowed.")
 
         return video
+        
